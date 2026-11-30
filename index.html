@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Noam Tene Jungle</title>
+
+  <link rel="stylesheet" href="bootstrap.rtl.min.css">
+  <link rel="stylesheet" href="style.css">
+
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <header class="jungle-header text-center">
+    <div class="container">
+      <h1 class="jungle-title" lang="en" dir="ltr">Welcome to Noam's Jungle</h1>
+      <div class="controls" role="group" aria-label="בקרת קול">
+        <button type="button" class="btn btn-khaki" id="music-btn">השתקת מוזיקה</button>
+        <label class="volume-box" for="volume">
+          עוצמה
+          <input type="range" class="form-range" id="volume" min="0" max="100" value="80">
+        </label>
+        <button type="button" class="btn btn-terracotta" id="random-btn">חיה אקראית</button>
+        <button type="button" class="btn btn-ghost" id="stop-btn">עצירת כל הקולות</button>
+        <button type="button" class="btn btn-ghost" id="night-btn">מצב לילה</button>
+      </div>
+      <p class="music-hint" id="music-hint">הדפדפן חוסם השמעה אוטומטית. לחצו בכל מקום בדף כדי להפעיל את מנגינת הרקע.</p>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <!-- מה מושמע עכשיו -->
+    <section class="now-playing" aria-live="polite">
+      <div id="now-playing">
+        <p class="now-placeholder">לחצו על חיה, או על המספר שלה במקלדת, כדי לשמוע אותה.</p>
+      </div>
+    </section>
+
+    <!-- רשת החיות: נבנית ב-JavaScript. Bootstrap Grid: 2 עמודות בנייד, 3 בטאבלט, 4 במחשב -->
+    <section aria-label="חיות הג'ונגל">
+      <div class="row g-3" id="animal-grid"></div>
+    </section>
+
+    <!-- היסטוריית השמעות -->
+    <section class="history-box">
+      <h2 class="h4">מה שמעתם עד עכשיו? <span class="count-badge" id="counter">0</span></h2>
+      <ol id="history-list" class="history-list"></ol>
+      <p id="history-empty" class="text-muted">עדיין לא שמעתם אף חיה.</p>
+    </section>
+  </main>
+
+
+</body>
+</html>

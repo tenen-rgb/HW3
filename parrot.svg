@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="תוכי">
+  <path d="M60 190 C40 140 50 100 80 90 L140 90 C170 110 160 160 140 190z" fill="#2E9E5B"/>
+  <path d="M70 190 C60 150 70 120 90 110 C110 130 118 160 112 190z" fill="#1E78C2"/>
+  <path d="M110 190 C106 160 118 130 138 112 C150 140 146 170 134 190z" fill="#F2C230"/>
+  <path d="M82 52 C76 30 92 16 100 30 C102 14 124 14 124 36" fill="#E5382B"/>
+  <circle cx="102" cy="64" r="44" fill="#E5382B"/>
+  <circle cx="92" cy="60" r="19" fill="#fff"/><circle cx="92" cy="60" r="10" fill="#1B1B1B"/><circle cx="95" cy="57" r="3.4" fill="#fff"/>
+  <path d="M120 54 C168 40 176 82 150 100 C148 82 136 76 120 78z" fill="#F2C230"/>
+  <path d="M120 78 C136 78 146 84 150 100 C140 104 124 98 120 78z" fill="#D9A21A"/>
+  <path d="M60 80 q4 -12 16 -14" fill="none" stroke="#B22A20" stroke-width="3" stroke-linecap="round"/>
+</svg>

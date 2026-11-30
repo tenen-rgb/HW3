@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="ינשוף">
+  <path d="M40 40 L64 70 L36 78z" fill="#6B4A2E"/><path d="M160 40 L136 70 L164 78z" fill="#6B4A2E"/>
+  <ellipse cx="100" cy="112" rx="68" ry="78" fill="#8A6038"/>
+  <ellipse cx="100" cy="136" rx="42" ry="50" fill="#E9D3AC"/>
+  <path d="M78 122 q6 6 12 0 M98 122 q6 6 12 0 M118 122 q6 6 12 0 M88 140 q6 6 12 0 M108 140 q6 6 12 0 M78 158 q6 6 12 0 M98 158 q6 6 12 0 M118 158 q6 6 12 0" fill="none" stroke="#B48A55" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="70" cy="82" r="28" fill="#F5E6C4"/><circle cx="130" cy="82" r="28" fill="#F5E6C4"/>
+  <circle cx="70" cy="82" r="19" fill="#F2B632"/><circle cx="130" cy="82" r="19" fill="#F2B632"/>
+  <circle cx="70" cy="82" r="10" fill="#1B1B1B"/><circle cx="130" cy="82" r="10" fill="#1B1B1B"/>
+  <circle cx="73" cy="78" r="3.4" fill="#fff"/><circle cx="133" cy="78" r="3.4" fill="#fff"/>
+  <path d="M90 96 h20 l-10 22z" fill="#E67E22"/>
+  <path d="M30 120 C14 150 30 180 52 176 C44 156 42 136 46 118z M170 120 C186 150 170 180 148 176 C156 156 158 136 154 118z" fill="#6B4A2E"/>
+  <path d="M82 192 h14 M104 192 h14" stroke="#E67E22" stroke-width="6" stroke-linecap="round"/>
+</svg>

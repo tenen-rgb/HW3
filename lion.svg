@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="אריה">
+  <g fill="#B8651B">
+    <circle cx="100" cy="100" r="82"/>
+    <circle cx="100" cy="22" r="22"/><circle cx="143" cy="34" r="22"/><circle cx="173" cy="68" r="22"/><circle cx="178" cy="112" r="22"/>
+    <circle cx="156" cy="152" r="22"/><circle cx="116" cy="176" r="22"/><circle cx="72" cy="176" r="22"/><circle cx="42" cy="152" r="22"/>
+    <circle cx="22" cy="112" r="22"/><circle cx="27" cy="68" r="22"/><circle cx="57" cy="34" r="22"/>
+  </g>
+  <circle cx="100" cy="100" r="70" fill="#8F4A12"/>
+  <circle cx="58" cy="58" r="16" fill="#F3B95A"/><circle cx="142" cy="58" r="16" fill="#F3B95A"/>
+  <circle cx="58" cy="58" r="8" fill="#E58E8E"/><circle cx="142" cy="58" r="8" fill="#E58E8E"/>
+  <circle cx="100" cy="104" r="50" fill="#F3B95A"/>
+  <ellipse cx="100" cy="124" rx="28" ry="22" fill="#FBE3B6"/>
+  <circle cx="80" cy="92" r="7" fill="#2B1A0E"/><circle cx="120" cy="92" r="7" fill="#2B1A0E"/>
+  <circle cx="82" cy="90" r="2.5" fill="#fff"/><circle cx="122" cy="90" r="2.5" fill="#fff"/>
+  <path d="M88 108 h24 l-12 14z" fill="#4A2A18"/>
+  <path d="M100 122 v8 M100 130 q-10 10 -20 2 M100 130 q10 10 20 2" fill="none" stroke="#4A2A18" stroke-width="3" stroke-linecap="round"/>
+</svg>
